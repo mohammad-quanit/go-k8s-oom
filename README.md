@@ -1,6 +1,6 @@
 # OOM Test Project
 
-This project reproduces Out of Memory (OOM) killed issues in Kubernetes pods.
+This project reproduces Out of Memory (OOM) killed issues in Kubernetes pods. (Intended for testing a feature)
 
 ## What it does:
 - Generates a CSV file with 100,000 columns and 1,000 rows
